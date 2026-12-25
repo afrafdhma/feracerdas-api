@@ -1,4 +1,4 @@
-module kirimcerdas/api
+module feracerdas/api
 
 go 1.24.0
 
